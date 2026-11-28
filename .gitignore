@@ -1,0 +1,16 @@
+.env
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+storage/*
+!storage/.gitkeep
+backups/
+*.log
+config/companies.json
+desktop/node_modules/
+desktop/dist/
+.claude/settings.local.json
+storage/secrets.dpapi.json

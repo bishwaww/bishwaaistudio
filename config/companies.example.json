@@ -1,0 +1,38 @@
+{
+  "workspaces": [
+    {
+      "name": "My Company",
+      "kind": "own",
+      "order": 0,
+      "color": "#F5B700",
+      "font": "Poppins",
+      "tagline": "What the company does",
+      "services": [
+        "Digital marketing",
+        "Web development"
+      ],
+      "folder_path": "F:\\MyCompany",
+      "logo_src": "F:\\MyCompany\\logo.png",
+      "logo_mode": "light_bg",
+      "clients": [
+        {
+          "name": "Example Client",
+          "folder_path": "F:\\MyCompany\\Clients\\Example"
+        }
+      ]
+    },
+    {
+      "name": "Employer",
+      "kind": "work",
+      "order": 1,
+      "color": "#94A3B8",
+      "font": "",
+      "tagline": "Client work done as an employee",
+      "services": [],
+      "folder_path": "",
+      "logo_src": "",
+      "logo_mode": "",
+      "clients": []
+    }
+  ]
+}
